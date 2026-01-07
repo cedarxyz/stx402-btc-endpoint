@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: bitcoin-pump-checker
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PAYMENT_ADDRESS
+        sync: false
+      - key: PORT
+        value: 10000
+      - key: PRICE_MICROSTX
+        value: 10000
